@@ -19,6 +19,50 @@
     "data" : { },
     "children" : [ ],
     "type" : "stringList"
+  }, {
+    "id" : "j1_2",
+    "text" : "offset",
+    "li_attr" : {
+      "id" : "j1_2"
+    },
+    "a_attr" : {
+      "href" : "#",
+      "id" : "j1_2_anchor"
+    },
+    "state" : {
+      "loaded" : true,
+      "opened" : false,
+      "selected" : false,
+      "disabled" : false
+    },
+    "data" : {
+      "guid" : "af09afc2-0406-4614-ad98-080d6c2dab78",
+      "columnType" : "-1"
+    },
+    "children" : [ ],
+    "type" : "integer"
+  }, {
+    "id" : "j1_3",
+    "text" : "limit",
+    "li_attr" : {
+      "id" : "j1_3"
+    },
+    "a_attr" : {
+      "href" : "#",
+      "id" : "j1_3_anchor"
+    },
+    "state" : {
+      "loaded" : true,
+      "opened" : false,
+      "selected" : true,
+      "disabled" : false
+    },
+    "data" : {
+      "guid" : "f0c85e73-d6df-4305-b893-55b238f41596",
+      "columnType" : "-1"
+    },
+    "children" : [ ],
+    "type" : "integer"
   } ],
   "output" : [ {
     "id" : "j2_1",
@@ -163,10 +207,10 @@
   } ],
   "package" : "cGFja2FnZSBwYWNrYWdlcy5NQ1BOZXN0LnNlcnZpY2VzLmphdmE7",
   "imports" : "aW1wb3J0IG1jcG5lc3QuY29yZS50b29scy5hcGkuTUNQR2F0ZXdheTsKaW1wb3J0IGNvbS5la2EubWlkZGxld2FyZS5zZXJ2aWNlLkRhdGFQaXBlbGluZTsKaW1wb3J0IGNvbS5la2EubWlkZGxld2FyZS50ZW1wbGF0ZS5TbmlwcGV0RXhjZXB0aW9uOwppbXBvcnQgamF2YS51dGlsLkxpc3Q7",
-  "main" : "dHJ5IHsKICAgIGRhdGFQaXBlbGluZS5wdXQoInJlc3VsdCIsIE1DUEdhdGV3YXkubGlzdENvbGxlY3Rpb25zKGFzU3RyaW5nQXJyYXkoZGF0YVBpcGVsaW5lLmdldCgia2V5d29yZHMiKSkpKTsKICAgIGRhdGFQaXBlbGluZS5wdXQoInN0YXR1cyIsICJzdWNjZXNzIik7Cn0gY2F0Y2ggKEV4Y2VwdGlvbiBlKSB7CiAgICBkYXRhUGlwZWxpbmUuY2xlYXIoKTsKICAgIGRhdGFQaXBlbGluZS5wdXQoInN0YXR1cyIsICJmYWlsZWQiKTsKICAgIGRhdGFQaXBlbGluZS5wdXQoImVycm9yIiwgZS5nZXRNZXNzYWdlKCkpOwogICAgdGhyb3cgbmV3IFNuaXBwZXRFeGNlcHRpb24oZGF0YVBpcGVsaW5lLCAibGlzdENvbGxlY3Rpb25zIGZhaWxlZCIsIGUpOwp9",
+  "main" : "dHJ5IHsKICAgIGludCBvZmZzZXQgPSBkYXRhUGlwZWxpbmUuZ2V0SW50ZWdlcigib2Zmc2V0Iik7CiAgICBpbnQgbGltaXQgPSBkYXRhUGlwZWxpbmUuZ2V0SW50ZWdlcigibGltaXQiKTsKICAgIGRhdGFQaXBlbGluZS5wdXQoInJlc3VsdCIsIE1DUEdhdGV3YXkubGlzdENvbGxlY3Rpb25zKGFzU3RyaW5nQXJyYXkoZGF0YVBpcGVsaW5lLmdldCgia2V5d29yZHMiKSksIG9mZnNldCwgbGltaXQpKTsKICAgIGRhdGFQaXBlbGluZS5wdXQoInN0YXR1cyIsICJzdWNjZXNzIik7Cn0gY2F0Y2ggKEV4Y2VwdGlvbiBlKSB7CiAgICBkYXRhUGlwZWxpbmUuY2xlYXIoKTsKICAgIGRhdGFQaXBlbGluZS5wdXQoInN0YXR1cyIsICJmYWlsZWQiKTsKICAgIGRhdGFQaXBlbGluZS5wdXQoImVycm9yIiwgZS5nZXRNZXNzYWdlKCkpOwogICAgdGhyb3cgbmV3IFNuaXBwZXRFeGNlcHRpb24oZGF0YVBpcGVsaW5lLCAibGlzdENvbGxlY3Rpb25zIGZhaWxlZCIsIGUpOwp9",
   "staticWorkspace" : "cHJpdmF0ZSBzdGF0aWMgU3RyaW5nW10gYXNTdHJpbmdBcnJheShPYmplY3QgdmFsdWUpIHsKICAgIGlmICh2YWx1ZSA9PSBudWxsKSB7CiAgICAgICAgcmV0dXJuIG51bGw7CiAgICB9CiAgICBpZiAodmFsdWUgaW5zdGFuY2VvZiBTdHJpbmdbXSBhcnJheSkgewogICAgICAgIHJldHVybiBhcnJheTsKICAgIH0KICAgIGlmICh2YWx1ZSBpbnN0YW5jZW9mIExpc3Q8Pz4gbGlzdCkgewogICAgICAgIFN0cmluZ1tdIHJlc3VsdCA9IG5ldyBTdHJpbmdbbGlzdC5zaXplKCldOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgbGlzdC5zaXplKCk7IGkrKykgewogICAgICAgICAgICByZXN1bHRbaV0gPSBTdHJpbmcudmFsdWVPZihsaXN0LmdldChpKSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXN1bHQ7CiAgICB9CiAgICByZXR1cm4gbmV3IFN0cmluZ1tdIHsgU3RyaW5nLnZhbHVlT2YodmFsdWUpIH07Cn0=",
   "version" : "v1",
   "consumers" : "",
   "developers" : "developers",
-  "lockedByUser" : "admin"
+  "lockedByUser" : "rupeshgupta@syncloop.com"
 }

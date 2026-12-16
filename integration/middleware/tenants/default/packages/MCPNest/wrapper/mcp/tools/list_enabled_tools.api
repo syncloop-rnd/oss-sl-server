@@ -18,7 +18,9 @@
         "disabled" : false,
         "hidden" : false
       },
-      "data" : { },
+      "data" : {
+          "fieldDescription" : "UmVxdWVzdCBlbnZlbG9wZSBmb3IgTUNQIHRvb2wgZGlzY292ZXJ5Lg=="
+        },
       "children" : [ {
         "id" : "j2_2",
         "text" : "collectionId",
@@ -36,7 +38,9 @@
           "disabled" : false,
           "hidden" : false
         },
-        "data" : { },
+        "data" : {
+          "fieldDescription" : "UmVxdWlyZWQgTUNQIGNvbGxlY3Rpb24gaWRlbnRpZmllciBmcm9tIHRoZSBhZ2VudCBvciBhcHBsaWNhdGlvbidzIGNvbmZpZ3VyZWQgY29sbGVjdGlvbiBjb250ZXh0OyBwYXNzIGl0IHVuY2hhbmdlZCB0byBsaXN0IHRoZSBlbmFibGVkIHRvb2xzIGluIHRoYXQgY29sbGVjdGlvbi4="
+        },
         "children" : [ ],
         "type" : "string"
       } ],
@@ -358,7 +362,7 @@
     } ],
     "api_info" : {
       "title" : "List available tools",
-      "description" : "List all the enabled tools available to enhance the functionality of the agent. The tools can be searched by providing keywords. CollectionId id is required."
+      "description" : "First step in the agent tool-discovery flow. Lists the enabled tools in the supplied MCP collection by calling the internal listToolsByCollectionId service. collectionId must come from the agent's configured MCP collection context; it is not a tool name or tool UUID. This wrapper exposes only collectionId, so keyword, offset, and limit values are not supplied here and the service uses its defaults. For each result, use the returned collectionToolId as the exact identifier for tool_details and, after inspecting its schema, execute_tool. Do not execute a tool by name alone. Example request: {\"*payload\":{\"collectionId\":\"collection-uuid\"}}. Response: status, optional error, and result entries containing name, description, and collectionToolId."
     },
     "lockedByUser" : "admin"
   },

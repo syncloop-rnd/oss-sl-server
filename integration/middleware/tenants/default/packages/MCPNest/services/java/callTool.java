@@ -8,6 +8,9 @@ try {
             java.util.Map<String, Object> request = new java.util.HashMap<>();
             request.put("toolId", dataPipeline.getString("toolId"));
             request.put("collectionToolId", dataPipeline.getString("collectionToolId"));
+  
+  			java.util.Map<String, Object> payload = new java.util.HashMap<>();
+  			//payload.put("*payload", dataPipeline.getAsMap("arguments"));
             request.put("arguments", dataPipeline.getAsMap("arguments"));
             dataPipeline.put("result", MCPGateway.callTool(request));
             dataPipeline.put("status", "success");

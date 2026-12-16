@@ -19,6 +19,7 @@
         "hidden" : false
       },
       "data" : {
+          "fieldDescription" : "UmVxdWVzdCBlbnZlbG9wZSBmb3IgcmV0cmlldmluZyBvbmUgZW5hYmxlZCBNQ1AgdG9vbCdzIGV4ZWN1dGlvbiBtZXRhZGF0YS4=",
         "guid" : "c84fb47d-cd1d-4a5e-9199-4fefe6e7eeb0",
         "columnType" : "-1"
       },
@@ -39,7 +40,9 @@
           "disabled" : false,
           "hidden" : false
         },
-        "data" : { },
+        "data" : {
+          "fieldDescription" : "UmVxdWlyZWQgcm91dGUgaWRlbnRpZmllciBjb3BpZWQgZXhhY3RseSBmcm9tIGxpc3RfZW5hYmxlZF90b29scy5yZXN1bHRbXS5jb2xsZWN0aW9uVG9vbElkOyB1c2UgaXQgdG8gcmV0cmlldmUgZGV0YWlscyBmb3IgdGhhdCBlbmFibGVkIHRvb2wu"
+        },
         "children" : [ ],
         "type" : "string"
       } ],
@@ -618,7 +621,7 @@
     } ],
     "api_info" : {
       "title" : "Tool Details",
-      "description" : "Provide tool details for the requested tool. Requires toolId."
+      "description" : "Second step in the agent tool-discovery flow. Call this only after list_enabled_tools and pass the exact collectionToolId returned in one result item. The wrapper calls getToolUsageDetails for that route and returns the tool identity, description, usage guidance, execution environment, working directory, and inputSchema. Read inputSchema before execute_tool: it defines accepted argument keys, types, and any required values. collectionToolId is the route identifier, not the human-readable name. Example request: {\"*payload\":{\"collectionToolId\":\"collection-tool-uuid\"}}. Response: status, optional error, and result containing name, description, usageDetails, currentOS, workingDirectory, and inputSchema fields such as type, command, args, timeoutSeconds, query, and text."
     },
     "lockedByUser" : "admin"
   },

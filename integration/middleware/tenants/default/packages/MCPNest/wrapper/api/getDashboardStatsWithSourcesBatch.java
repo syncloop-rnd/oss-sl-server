@@ -1,4 +1,4 @@
-package packages.MCPNest.wrapper.api.oauth;
+package packages.MCPNest.wrapper.api;
 
 import com.eka.middleware.service.DataPipeline;
 import com.eka.middleware.service.ServiceUtils;
@@ -17,20 +17,20 @@ import java.util.concurrent.ConcurrentHashMap;
 import io.undertow.util.HttpString;
 import com.eka.middleware.heap.CacheManager;//-----reset fix
 
-public final class listOAuthCategories {
+public final class getDashboardStatsWithSourcesBatch {
 
 	private static Long timeout=0l;//-----reset fix
 	private static Integer resetServiceInMS=5000;//-----reset fix
 	static final String syncBlock=new String("sync");
 	private static JsonObject mainflowJsonObject=null;
 	public static final void main(DataPipeline dataPipeline) throws SnippetException{
-		String fqn="packages.MCPNest.wrapper.api.oauth.listOAuthCategories";
+		String fqn="packages.MCPNest.wrapper.api.getDashboardStatsWithSourcesBatch";
 		Map<String, Object> passThroughData=new HashMap<>();
 		Long startTime=System.currentTimeMillis();
 		Long nanoSec=System.nanoTime();
 		passThroughData.put("nanoSec", nanoSec);
 	    passThroughData.put("startTime", startTime);
-		passThroughData.put("flowRef", "packages/MCPNest/wrapper/api/oauth/listOAuthCategories.api");
+		passThroughData.put("flowRef", "packages/MCPNest/wrapper/api/getDashboardStatsWithSourcesBatch.api");
 		passThroughData.put("timeout", timeout);
 		passThroughData.put("resetServiceInMS", resetServiceInMS);
 		try{
@@ -41,7 +41,7 @@ public final class listOAuthCategories {
 			dataPipeline.put("error", e.getMessage());
 			//dataPipeline.setResponseStatus(500);
 			dataPipeline.put("status", "Service error");
-			throw new SnippetException(dataPipeline,"Failed to execute listOAuthCategories", new Exception(e));
+			throw new SnippetException(dataPipeline,"Failed to execute getDashboardStatsWithSourcesBatch", new Exception(e));
 		}finally{
 			try{
 				ServiceUtils.afterServiceExecution(dataPipeline,fqn,passThroughData);

@@ -6,7 +6,9 @@ import java.util.List;
 public final class listCollections{
 	public static final void main(DataPipeline dataPipeline) throws SnippetException{
 try {
-    dataPipeline.put("result", MCPGateway.listCollections(asStringArray(dataPipeline.get("keywords"))));
+    int offset = dataPipeline.getInteger("offset");
+    int limit = dataPipeline.getInteger("limit");
+    dataPipeline.put("result", MCPGateway.listCollections(asStringArray(dataPipeline.get("keywords")), offset, limit));
     dataPipeline.put("status", "success");
 } catch (Exception e) {
     dataPipeline.clear();

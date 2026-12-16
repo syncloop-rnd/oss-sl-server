@@ -1,0 +1,2332 @@
+{
+  "latest": {
+    "createdTS": "",
+    "input": [
+      {
+        "id": "batch_input_1",
+        "text": "*payload",
+        "li_attr": {
+          "id": "batch_input_1"
+        },
+        "a_attr": {
+          "href": "#",
+          "id": "batch_input_1_anchor"
+        },
+        "state": {
+          "loaded": true,
+          "opened": true,
+          "selected": false,
+          "disabled": false,
+          "hidden": false
+        },
+        "data": {},
+        "children": [
+          {
+            "id": "batch_input_2",
+            "text": "requests",
+            "li_attr": {
+              "id": "batch_input_2"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_input_2_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": true,
+              "selected": false,
+              "disabled": false
+            },
+            "data": {},
+            "children": [
+              {
+                "id": "batch_input_3",
+                "text": "zoomLevel",
+                "li_attr": {
+                  "id": "batch_input_3"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_input_3_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_input_4",
+                "text": "startDate",
+                "li_attr": {
+                  "id": "batch_input_4"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_input_4_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_input_5",
+                "text": "endDate",
+                "li_attr": {
+                  "id": "batch_input_5"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_input_5_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_input_6",
+                "text": "mcpId",
+                "li_attr": {
+                  "id": "batch_input_6"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_input_6_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_input_7",
+                "text": "collectionId",
+                "li_attr": {
+                  "id": "batch_input_7"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_input_7_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_input_8",
+                "text": "collectionToolId",
+                "li_attr": {
+                  "id": "batch_input_8"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_input_8_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_input_9",
+                "text": "status",
+                "li_attr": {
+                  "id": "batch_input_9"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_input_9_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_input_10",
+                "text": "toolId",
+                "li_attr": {
+                  "id": "batch_input_10"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_input_10_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": true,
+                  "disabled": false
+                },
+                "data": {
+                  "guid": "7a2243ef-ba1b-4144-a81e-3d6df280e68c",
+                  "columnType": "-1"
+                },
+                "children": [],
+                "type": "string"
+              }
+            ],
+            "type": "documentList"
+          }
+        ],
+        "type": "document"
+      }
+    ],
+    "output": [
+      {
+        "id": "batch_output_1",
+        "text": "status",
+        "li_attr": {
+          "id": "batch_output_1"
+        },
+        "a_attr": {
+          "href": "#",
+          "id": "batch_output_1_anchor"
+        },
+        "state": {
+          "loaded": true,
+          "opened": false,
+          "selected": false,
+          "disabled": false,
+          "hidden": false
+        },
+        "data": {},
+        "children": [],
+        "type": "string"
+      },
+      {
+        "id": "batch_output_2",
+        "text": "error",
+        "li_attr": {
+          "id": "batch_output_2"
+        },
+        "a_attr": {
+          "href": "#",
+          "id": "batch_output_2_anchor"
+        },
+        "state": {
+          "loaded": true,
+          "opened": false,
+          "selected": false,
+          "disabled": false,
+          "hidden": false
+        },
+        "data": {},
+        "children": [],
+        "type": "string"
+      },
+      {
+        "id": "batch_output_3",
+        "text": "result",
+        "li_attr": {
+          "id": "batch_output_3"
+        },
+        "a_attr": {
+          "href": "#",
+          "id": "batch_output_3_anchor"
+        },
+        "state": {
+          "loaded": true,
+          "opened": false,
+          "selected": false,
+          "disabled": false,
+          "hidden": false
+        },
+        "data": {},
+        "children": [
+          {
+            "id": "batch_output_4",
+            "text": "success",
+            "li_attr": {
+              "id": "batch_output_4"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_4_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "boolean"
+          },
+          {
+            "id": "batch_output_5",
+            "text": "message",
+            "li_attr": {
+              "id": "batch_output_5"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_5_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_6",
+            "text": "view",
+            "li_attr": {
+              "id": "batch_output_6"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_6_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_7",
+            "text": "zoomLevel",
+            "li_attr": {
+              "id": "batch_output_7"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_7_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_8",
+            "text": "startDate",
+            "li_attr": {
+              "id": "batch_output_8"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_8_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_9",
+            "text": "endDate",
+            "li_attr": {
+              "id": "batch_output_9"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_9_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_10",
+            "text": "mcpCount",
+            "li_attr": {
+              "id": "batch_output_10"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_10_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "integer"
+          },
+          {
+            "id": "batch_output_11",
+            "text": "collectionCount",
+            "li_attr": {
+              "id": "batch_output_11"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_11_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "integer"
+          },
+          {
+            "id": "batch_output_12",
+            "text": "totalTransactions",
+            "li_attr": {
+              "id": "batch_output_12"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_12_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "integer"
+          },
+          {
+            "id": "batch_output_13",
+            "text": "successCount",
+            "li_attr": {
+              "id": "batch_output_13"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_13_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "integer"
+          },
+          {
+            "id": "batch_output_14",
+            "text": "failureCount",
+            "li_attr": {
+              "id": "batch_output_14"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_14_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "integer"
+          },
+          {
+            "id": "batch_output_15",
+            "text": "rawResponseTokenCount",
+            "li_attr": {
+              "id": "batch_output_15"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_15_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "integer"
+          },
+          {
+            "id": "batch_output_16",
+            "text": "transactionPercent",
+            "li_attr": {
+              "id": "batch_output_16"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_16_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "number"
+          },
+          {
+            "id": "batch_output_17",
+            "text": "successPercent",
+            "li_attr": {
+              "id": "batch_output_17"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_17_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "number"
+          },
+          {
+            "id": "batch_output_18",
+            "text": "failurePercent",
+            "li_attr": {
+              "id": "batch_output_18"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_18_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "number"
+          },
+          {
+            "id": "batch_output_19",
+            "text": "mcpId",
+            "li_attr": {
+              "id": "batch_output_19"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_19_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_20",
+            "text": "mcpAlias",
+            "li_attr": {
+              "id": "batch_output_20"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_20_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_21",
+            "text": "collectionId",
+            "li_attr": {
+              "id": "batch_output_21"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_21_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_22",
+            "text": "collectionName",
+            "li_attr": {
+              "id": "batch_output_22"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_22_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_23",
+            "text": "collectionToolId",
+            "li_attr": {
+              "id": "batch_output_23"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_23_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_24",
+            "text": "toolId",
+            "li_attr": {
+              "id": "batch_output_24"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_24_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_25",
+            "text": "toolName",
+            "li_attr": {
+              "id": "batch_output_25"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_25_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_26",
+            "text": "alias",
+            "li_attr": {
+              "id": "batch_output_26"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_26_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_27",
+            "text": "statusFilter",
+            "li_attr": {
+              "id": "batch_output_27"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_27_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_28",
+            "text": "globalSuccessCount",
+            "li_attr": {
+              "id": "batch_output_28"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_28_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "integer"
+          },
+          {
+            "id": "batch_output_29",
+            "text": "globalFailureCount",
+            "li_attr": {
+              "id": "batch_output_29"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_29_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "integer"
+          },
+          {
+            "id": "batch_output_30",
+            "text": "mcps",
+            "li_attr": {
+              "id": "batch_output_30"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_30_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": true,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [
+              {
+                "id": "batch_output_31",
+                "text": "totalTransactions",
+                "li_attr": {
+                  "id": "batch_output_31"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_31_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              },
+              {
+                "id": "batch_output_32",
+                "text": "successCount",
+                "li_attr": {
+                  "id": "batch_output_32"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_32_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              },
+              {
+                "id": "batch_output_33",
+                "text": "failureCount",
+                "li_attr": {
+                  "id": "batch_output_33"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_33_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              },
+              {
+                "id": "batch_output_34",
+                "text": "rawResponseTokenCount",
+                "li_attr": {
+                  "id": "batch_output_34"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_34_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              },
+              {
+                "id": "batch_output_35",
+                "text": "transactionPercent",
+                "li_attr": {
+                  "id": "batch_output_35"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_35_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "number"
+              },
+              {
+                "id": "batch_output_36",
+                "text": "successPercent",
+                "li_attr": {
+                  "id": "batch_output_36"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_36_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "number"
+              },
+              {
+                "id": "batch_output_37",
+                "text": "failurePercent",
+                "li_attr": {
+                  "id": "batch_output_37"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_37_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "number"
+              },
+              {
+                "id": "batch_output_38",
+                "text": "mcpId",
+                "li_attr": {
+                  "id": "batch_output_38"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_38_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_39",
+                "text": "mcpAlias",
+                "li_attr": {
+                  "id": "batch_output_39"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_39_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_40",
+                "text": "mcpName",
+                "li_attr": {
+                  "id": "batch_output_40"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_40_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              }
+            ],
+            "type": "documentList"
+          },
+          {
+            "id": "batch_output_41",
+            "text": "collections",
+            "li_attr": {
+              "id": "batch_output_41"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_41_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": true,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [
+              {
+                "id": "batch_output_42",
+                "text": "totalTransactions",
+                "li_attr": {
+                  "id": "batch_output_42"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_42_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              },
+              {
+                "id": "batch_output_43",
+                "text": "successCount",
+                "li_attr": {
+                  "id": "batch_output_43"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_43_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              },
+              {
+                "id": "batch_output_44",
+                "text": "failureCount",
+                "li_attr": {
+                  "id": "batch_output_44"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_44_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              },
+              {
+                "id": "batch_output_45",
+                "text": "rawResponseTokenCount",
+                "li_attr": {
+                  "id": "batch_output_45"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_45_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              },
+              {
+                "id": "batch_output_46",
+                "text": "transactionPercent",
+                "li_attr": {
+                  "id": "batch_output_46"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_46_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "number"
+              },
+              {
+                "id": "batch_output_47",
+                "text": "successPercent",
+                "li_attr": {
+                  "id": "batch_output_47"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_47_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "number"
+              },
+              {
+                "id": "batch_output_48",
+                "text": "failurePercent",
+                "li_attr": {
+                  "id": "batch_output_48"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_48_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "number"
+              },
+              {
+                "id": "batch_output_49",
+                "text": "collectionId",
+                "li_attr": {
+                  "id": "batch_output_49"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_49_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_50",
+                "text": "collectionName",
+                "li_attr": {
+                  "id": "batch_output_50"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_50_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_51",
+                "text": "mcpId",
+                "li_attr": {
+                  "id": "batch_output_51"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_51_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_52",
+                "text": "mcpAlias",
+                "li_attr": {
+                  "id": "batch_output_52"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_52_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              }
+            ],
+            "type": "documentList"
+          },
+          {
+            "id": "batch_output_53",
+            "text": "tools",
+            "li_attr": {
+              "id": "batch_output_53"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_53_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": true,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [
+              {
+                "id": "batch_output_54",
+                "text": "totalTransactions",
+                "li_attr": {
+                  "id": "batch_output_54"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_54_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              },
+              {
+                "id": "batch_output_55",
+                "text": "successCount",
+                "li_attr": {
+                  "id": "batch_output_55"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_55_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              },
+              {
+                "id": "batch_output_56",
+                "text": "failureCount",
+                "li_attr": {
+                  "id": "batch_output_56"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_56_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              },
+              {
+                "id": "batch_output_57",
+                "text": "rawResponseTokenCount",
+                "li_attr": {
+                  "id": "batch_output_57"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_57_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              },
+              {
+                "id": "batch_output_58",
+                "text": "transactionPercent",
+                "li_attr": {
+                  "id": "batch_output_58"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_58_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "number"
+              },
+              {
+                "id": "batch_output_59",
+                "text": "successPercent",
+                "li_attr": {
+                  "id": "batch_output_59"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_59_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "number"
+              },
+              {
+                "id": "batch_output_60",
+                "text": "failurePercent",
+                "li_attr": {
+                  "id": "batch_output_60"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_60_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "number"
+              },
+              {
+                "id": "batch_output_61",
+                "text": "collectionToolId",
+                "li_attr": {
+                  "id": "batch_output_61"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_61_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_62",
+                "text": "toolId",
+                "li_attr": {
+                  "id": "batch_output_62"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_62_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_63",
+                "text": "toolName",
+                "li_attr": {
+                  "id": "batch_output_63"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_63_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_64",
+                "text": "alias",
+                "li_attr": {
+                  "id": "batch_output_64"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_64_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_65",
+                "text": "description",
+                "li_attr": {
+                  "id": "batch_output_65"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_65_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_66",
+                "text": "toolInputInterceptorApiRef",
+                "li_attr": {
+                  "id": "batch_output_66"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_66_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_67",
+                "text": "toolOutputInterceptorApiRef",
+                "li_attr": {
+                  "id": "batch_output_67"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_67_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_68",
+                "text": "cacheExpireSeconds",
+                "li_attr": {
+                  "id": "batch_output_68"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_68_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              }
+            ],
+            "type": "documentList"
+          },
+          {
+            "id": "batch_output_69",
+            "text": "logs",
+            "li_attr": {
+              "id": "batch_output_69"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_69_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": true,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [
+              {
+                "id": "batch_output_70",
+                "text": "UUID",
+                "li_attr": {
+                  "id": "batch_output_70"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_70_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_71",
+                "text": "USER_ID",
+                "li_attr": {
+                  "id": "batch_output_71"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_71_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_72",
+                "text": "TENANT_NAME",
+                "li_attr": {
+                  "id": "batch_output_72"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_72_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_73",
+                "text": "MCP_ALIAS",
+                "li_attr": {
+                  "id": "batch_output_73"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_73_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_74",
+                "text": "COLLECTION_ALIAS",
+                "li_attr": {
+                  "id": "batch_output_74"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_74_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_75",
+                "text": "MCP_TOOL_ID",
+                "li_attr": {
+                  "id": "batch_output_75"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_75_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_76",
+                "text": "COLLECTION_TOOL_UUID",
+                "li_attr": {
+                  "id": "batch_output_76"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_76_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_77",
+                "text": "REQUEST_START_TIME",
+                "li_attr": {
+                  "id": "batch_output_77"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_77_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_78",
+                "text": "RESPONSE_RECEIVED_TIME",
+                "li_attr": {
+                  "id": "batch_output_78"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_78_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_79",
+                "text": "STATUS",
+                "li_attr": {
+                  "id": "batch_output_79"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_79_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_80",
+                "text": "ERROR",
+                "li_attr": {
+                  "id": "batch_output_80"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_80_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_81",
+                "text": "TOOL_INPUT_INTERCEPTOR_API_REF",
+                "li_attr": {
+                  "id": "batch_output_81"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_81_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_82",
+                "text": "FAILED_REQUEST_PAYLOAD",
+                "li_attr": {
+                  "id": "batch_output_82"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_82_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_83",
+                "text": "CREATED_AT",
+                "li_attr": {
+                  "id": "batch_output_83"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_83_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_84",
+                "text": "UPDATED_AT",
+                "li_attr": {
+                  "id": "batch_output_84"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_84_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_85",
+                "text": "rawResponseTokenCount",
+                "li_attr": {
+                  "id": "batch_output_85"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_85_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              },
+              {
+                "id": "batch_output_86",
+                "text": "POST_INTERCEPTOR_TOKEN_COUNT",
+                "li_attr": {
+                  "id": "batch_output_86"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_86_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "integer"
+              },
+              {
+                "id": "batch_output_87",
+                "text": "TOOL_OUTPUT_INTERCEPTOR_API_REF",
+                "li_attr": {
+                  "id": "batch_output_87"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_87_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "string"
+              },
+              {
+                "id": "batch_output_88",
+                "text": "CACHE_HIT",
+                "li_attr": {
+                  "id": "batch_output_88"
+                },
+                "a_attr": {
+                  "href": "#",
+                  "id": "batch_output_88_anchor"
+                },
+                "state": {
+                  "loaded": true,
+                  "opened": false,
+                  "selected": false,
+                  "disabled": false,
+                  "hidden": false
+                },
+                "data": {},
+                "children": [],
+                "type": "boolean"
+              }
+            ],
+            "type": "documentList"
+          },
+          {
+            "id": "batch_output_89",
+            "text": "rawLogCount",
+            "li_attr": {
+              "id": "batch_output_89"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_89_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "integer"
+          },
+          {
+            "id": "batch_output_90",
+            "text": "filteredOutLogCount",
+            "li_attr": {
+              "id": "batch_output_90"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_90_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "integer"
+          },
+          {
+            "id": "batch_output_91",
+            "text": "unparseableLogTimestampCount",
+            "li_attr": {
+              "id": "batch_output_91"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_91_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "integer"
+          },
+          {
+            "id": "batch_output_92",
+            "text": "toolInputInterceptorApiRef",
+            "li_attr": {
+              "id": "batch_output_92"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_92_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_93",
+            "text": "toolOutputInterceptorApiRef",
+            "li_attr": {
+              "id": "batch_output_93"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_93_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "string"
+          },
+          {
+            "id": "batch_output_94",
+            "text": "cacheExpireSeconds",
+            "li_attr": {
+              "id": "batch_output_94"
+            },
+            "a_attr": {
+              "href": "#",
+              "id": "batch_output_94_anchor"
+            },
+            "state": {
+              "loaded": true,
+              "opened": false,
+              "selected": false,
+              "disabled": false,
+              "hidden": false
+            },
+            "data": {},
+            "children": [],
+            "type": "integer"
+          }
+        ],
+        "type": "documentList"
+      }
+    ],
+    "api": [
+      {
+        "id": "j_batch_invoke",
+        "text": "Invoke",
+        "li_attr": {
+          "id": "j_batch_invoke"
+        },
+        "a_attr": {
+          "href": "javascript:void(0)",
+          "id": "j_batch_invoke_anchor"
+        },
+        "state": {
+          "loaded": true,
+          "opened": false,
+          "selected": false,
+          "disabled": false,
+          "hidden": false
+        },
+        "data": {
+          "guid": "dashboard-stats-batch-invoke",
+          "columnType": "-1",
+          "transformers": [
+            {
+              "op": "copy",
+              "from": "/status",
+              "to": "/status",
+              "inTypePath": "string",
+              "outTypePath": "string",
+              "direction": "out"
+            },
+            {
+              "op": "copy",
+              "from": "/error",
+              "to": "/error",
+              "inTypePath": "string",
+              "outTypePath": "string",
+              "direction": "out"
+            },
+            {
+              "op": "copy",
+              "from": "/result",
+              "to": "/result",
+              "inTypePath": "documentList",
+              "outTypePath": "documentList",
+              "direction": "out"
+            },
+            {
+              "op": "copy",
+              "from": "/*payload/requests",
+              "to": "/requests",
+              "inTypePath": "document/documentList",
+              "outTypePath": "documentList",
+              "direction": "in"
+            }
+          ],
+          "lines": [
+            {
+              "inputPath": "status",
+              "outputPath": "status",
+              "inpJsTree": "#launching_arrow_jsTree_function",
+              "outpJsTree": "#landing_arrow_jsTree",
+              "INPath": "status",
+              "OUTPath": "status",
+              "direction": "out",
+              "op": "copy",
+              "line": 0,
+              "dashedLine": false,
+              "inType": "string",
+              "outType": "string",
+              "inTypePath": "string",
+              "outTypePath": "string"
+            },
+            {
+              "inputPath": "error",
+              "outputPath": "error",
+              "inpJsTree": "#launching_arrow_jsTree_function",
+              "outpJsTree": "#landing_arrow_jsTree",
+              "INPath": "error",
+              "OUTPath": "error",
+              "direction": "out",
+              "op": "copy",
+              "line": 0,
+              "dashedLine": false,
+              "inType": "string",
+              "outType": "string",
+              "inTypePath": "string",
+              "outTypePath": "string"
+            },
+            {
+              "inputPath": "result",
+              "outputPath": "result",
+              "inpJsTree": "#launching_arrow_jsTree_function",
+              "outpJsTree": "#landing_arrow_jsTree",
+              "INPath": "result",
+              "OUTPath": "result",
+              "direction": "out",
+              "op": "copy",
+              "line": 0,
+              "dashedLine": false,
+              "inType": "documentList",
+              "outType": "documentList",
+              "inTypePath": "documentList",
+              "outTypePath": "documentList"
+            },
+            {
+              "inputPath": "*payload/requests",
+              "outputPath": "requests",
+              "inpJsTree": "#launching_arrow_jsTree",
+              "outpJsTree": "#landing_arrow_jsTree_function",
+              "INPath": "*payload/requests",
+              "OUTPath": "requests",
+              "direction": "in",
+              "op": "copy",
+              "line": 0,
+              "dashedLine": false,
+              "inType": "documentList",
+              "outType": "documentList",
+              "inTypePath": "document/documentList",
+              "outTypePath": "documentList"
+            }
+          ],
+          "dropList": [],
+          "createList": [],
+          "initiateList": [],
+          "fqn": "packages/MCPNest/services/java/getDashboardStatsWithSourcesBatch",
+          "serviceType": "service"
+        },
+        "children": [],
+        "type": "invoke"
+      }
+    ],
+    "api_info": {
+      "title": "Get Dashboard Stats With Sources Batch",
+      "description": "Accepts requests as an array and returns one dashboard stats result per request in the same order. Item-level failures are returned with success=false and a message."
+    }
+  },
+  "enableServiceDocumentValidation": false,
+  "created_on": "1793861980642",
+  "modified_on": 1793861980642
+}

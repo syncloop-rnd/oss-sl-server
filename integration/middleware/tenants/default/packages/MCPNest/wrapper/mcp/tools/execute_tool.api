@@ -18,7 +18,9 @@
         "disabled" : false,
         "hidden" : false
       },
-      "data" : { },
+      "data" : {
+          "fieldDescription" : "UmVxdWVzdCBlbnZlbG9wZSBjb250YWluaW5nIHRoZSBzZWxlY3RlZCB0b29sIHJvdXRlIGFuZCBzY2hlbWEtY29tcGxpYW50IGFyZ3VtZW50cy4="
+        },
       "children" : [ {
         "id" : "j2_2",
         "text" : "collectionToolId",
@@ -36,7 +38,9 @@
           "disabled" : false,
           "hidden" : false
         },
-        "data" : { },
+        "data" : {
+          "fieldDescription" : "UmVxdWlyZWQgcm91dGUgaWRlbnRpZmllciBmcm9tIGxpc3RfZW5hYmxlZF90b29scy5yZXN1bHRbXS5jb2xsZWN0aW9uVG9vbElkIGFuZCB0b29sX2RldGFpbHM7IHBhc3MgaXQgdW5jaGFuZ2VkIHNvIHRoZSBpbnRlbmRlZCBlbmFibGVkIGNvbGxlY3Rpb24gdG9vbCBpcyBpbnZva2VkLg=="
+        },
         "children" : [ ],
         "type" : "string"
       }, {
@@ -56,7 +60,9 @@
           "disabled" : false,
           "hidden" : false
         },
-        "data" : { },
+        "data" : {
+          "fieldDescription" : "UmVxdWlyZWQgZG9jdW1lbnQgb2YgYXJndW1lbnRzIGZvciB0aGUgc2VsZWN0ZWQgdG9vbC4gQ29uc3RydWN0IGl0IGZyb20gdG9vbF9kZXRhaWxzLnJlc3VsdC5pbnB1dFNjaGVtYTsgZG8gbm90IHNlbmQgdGhlIGVudGlyZSB0b29sX2RldGFpbHMgcmVzcG9uc2Ugb3IgaW52ZW50IHVuc3VwcG9ydGVkIGtleXMu"
+        },
         "children" : [ {
           "id" : "j2_4",
           "text" : "command",
@@ -74,7 +80,9 @@
             "disabled" : false,
             "hidden" : false
           },
-          "data" : { },
+          "data" : {
+          "fieldDescription" : "T3B0aW9uYWwgc2NoZW1hLWRlZmluZWQgY29tbWFuZCB2YWx1ZS4gVXNlIG9ubHkgd2hlbiB0b29sX2RldGFpbHMuaW5wdXRTY2hlbWEgZGVjbGFyZXMgY29tbWFuZCBhbmQgcGFzcyB0aGUgZXhwZWN0ZWQgY29tbWFuZCBzdHJpbmcu"
+        },
           "children" : [ ],
           "type" : "string"
         }, {
@@ -94,7 +102,9 @@
             "disabled" : false,
             "hidden" : false
           },
-          "data" : { },
+          "data" : {
+          "fieldDescription" : "T3B0aW9uYWwgc2NoZW1hLWRlZmluZWQgYXJndW1lbnQgbGlzdC4gVXNlIG9ubHkgd2hlbiBkZWNsYXJlZCBieSBpbnB1dFNjaGVtYSBhbmQgcHJlc2VydmUgaXRzIG9yZGVyIGFuZCBzdHJpbmctbGlzdCB0eXBlLg=="
+        },
           "children" : [ ],
           "type" : "stringList"
         }, {
@@ -114,7 +124,9 @@
             "disabled" : false,
             "hidden" : false
           },
-          "data" : { },
+          "data" : {
+          "fieldDescription" : "T3B0aW9uYWwgc2NoZW1hLWRlZmluZWQgZXhlY3V0aW9uIHRpbWVvdXQgaW4gc2Vjb25kcy4gVXNlIHRoZSB2YWx1ZSBzcGVjaWZpZWQgYnkgdGhlIHNlbGVjdGVkIHRvb2w7IGRvIG5vdCBhc3N1bWUgaXQgYXBwbGllcyB0byBldmVyeSB0b29sLg=="
+        },
           "children" : [ ],
           "type" : "integer"
         }, {
@@ -134,7 +146,9 @@
             "disabled" : false,
             "hidden" : false
           },
-          "data" : { },
+          "data" : {
+          "fieldDescription" : "T3B0aW9uYWwgc2NoZW1hLWRlZmluZWQgcXVlcnkgc3RyaW5nLiBQYXNzIGl0IG9ubHkgd2hlbiB0aGUgc2VsZWN0ZWQgdG9vbCdzIGlucHV0U2NoZW1hIGRlY2xhcmVzIHF1ZXJ5Lg=="
+        },
           "children" : [ ],
           "type" : "string"
         }, {
@@ -154,7 +168,9 @@
             "disabled" : false,
             "hidden" : false
           },
-          "data" : { },
+          "data" : {
+          "fieldDescription" : "T3B0aW9uYWwgc2NoZW1hLWRlZmluZWQgdGV4dCBzdHJpbmcuIFBhc3MgaXQgb25seSB3aGVuIHRoZSBzZWxlY3RlZCB0b29sJ3MgaW5wdXRTY2hlbWEgZGVjbGFyZXMgdGV4dC4="
+        },
           "children" : [ ],
           "type" : "string"
         } ],
@@ -438,7 +454,7 @@
     } ],
     "api_info" : {
       "title" : "Execute Tool",
-      "description" : "This tool provides a functionality to execute the tool by providing the toolId and arguments."
+      "description" : "Final step in the agent tool-discovery flow. Call this only after list_enabled_tools and tool_details. Pass the same collectionToolId returned by list_enabled_tools and documented by tool_details, then build arguments from the selected tool's inputSchema rather than from assumptions or the tool name. The internal callTool service forwards collectionToolId and the arguments document to MCPGateway.callTool. The returned tool result is expected to be a JSON string and is parsed into the output document by the wrapper. Arguments are tool-specific: include only schema-supported keys such as command, args, timeoutSeconds, query, or text, using the types shown by tool_details. Example request: {\"*payload\":{\"collectionToolId\":\"collection-tool-uuid\",\"arguments\":{\"command\":\"example\",\"args\":[\"value\"],\"timeoutSeconds\":30,\"query\":\"\",\"text\":\"\"}}}. Response: status, optional error, and output containing the parsed result. If the selected tool returns non-JSON text, the wrapper's JSON parsing step can fail; follow the documented response contract."
     },
     "lockedByUser" : "admin"
   },
